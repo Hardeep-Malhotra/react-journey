@@ -46,7 +46,7 @@ class Navbar extends React.Component {
 🔹 Clean code structure
 🔹 Independent logic
 
-## 📌 Components in This Project
+## 📌 Component's in This Project
 
 **🔹 Navbar Component**
 
