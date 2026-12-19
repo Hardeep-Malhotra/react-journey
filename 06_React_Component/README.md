@@ -21,8 +21,7 @@ Instead of writing all code in one file, we create component's and reuse them.
 
 ## ⚛️ Type's of Component
 
-### 1. Functional Component ✅ (Used in this project)
-
+### 1. Functional Component ✅
 ```jsx
 function Navbar() {
   return <h1>Hello</h1>;
