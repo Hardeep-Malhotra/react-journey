@@ -38,7 +38,7 @@ class Navbar extends React.Component {
 }
 ```
 
-## 📌 Features of Component's
+## 📌 Features of Components
 
 🔹 Reusable
 🔹 Easy to manage
